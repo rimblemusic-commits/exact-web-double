@@ -30,7 +30,6 @@ const perks = [
   { icon: Zap, label: "Без вложений" },
   { icon: Smartphone, label: "С телефона" },
   { icon: Clock, label: "От 2 часов в день" },
-  { icon: GraduationCap, label: "Бесплатное обучение" },
 ];
 
 const reviews = [
@@ -175,7 +174,7 @@ function Hero() {
             <div>
               <div className="flex items-center gap-1 text-[#f5c542]">
                 {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-3.5 w-3.5 fill-current" />)}
-                <span className="ml-1 text-xs text-foreground/80">4.9 · 200+ учеников</span>
+                <span className="ml-1 text-xs text-foreground/80">4.9</span>
               </div>
             </div>
           </div>
@@ -202,8 +201,7 @@ function Hero() {
               <TrendingUp className="h-5 w-5 text-[#f5c542]" />
             </div>
             <div>
-              <div className="text-[11px] uppercase tracking-wider text-muted-foreground">Доход за месяц</div>
-              <div className="text-lg font-extrabold text-gold">+<AnimatedCounter to={160000} />&nbsp;₽</div>
+              <div className="text-lg font-extrabold text-gold">ZARGAROV</div>
             </div>
           </motion.div>
 
