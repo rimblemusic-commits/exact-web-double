@@ -245,10 +245,9 @@ function About() {
         </Reveal>
 
         <div className="grid gap-4 lg:col-span-3">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <StatCard value={<><AnimatedCounter to={20} /></>} label="лет" />
             <StatCard value={<><AnimatedCounter to={1} />&nbsp;млн ₽</>} label="суммарный доход учеников" gold />
-            <StatCard value={<><AnimatedCounter to={200} />+</>} label="активных учеников" />
           </div>
 
           <Reveal>
