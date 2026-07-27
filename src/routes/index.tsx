@@ -47,11 +47,34 @@ const faqs = [
   { q: "Нужны ли вложения?", a: "Нет. Стартовать можно с нуля — ни рубля вложений не требуется." },
 ];
 
-const included = [
-  "Бесплатные связки и информация по арбитражу",
-  "Актуальные сферы и оферы в арбитраже",
-  "Окружение единомышленников",
-  "Разборы кейсов и поддержка",
+const tiers = [
+  {
+    name: "Самостоятельный",
+    price: "20 000",
+    tagline: "Всё, чтобы стартовать без наставника",
+    features: [
+      "Полный видеокурс по арбитражу на РКО",
+      "Актуальные связки и оферы",
+      "Готовые скрипты и материалы",
+      "Доступ в закрытый чат учеников",
+      "Обновления курса навсегда",
+    ],
+    highlight: false,
+  },
+  {
+    name: "Наставничество",
+    price: "55 000",
+    tagline: "Личное сопровождение до результата",
+    features: [
+      "Всё из тарифа «Самостоятельный»",
+      "Личный разбор и стратегия под тебя",
+      "1-на-1 созвоны с ZARGAROV",
+      "Ведение до первых 100 000 ₽",
+      "Приоритетная поддержка 24/7",
+      "Доступ к приватным связкам",
+    ],
+    highlight: true,
+  },
 ];
 
 const steps = [
@@ -483,85 +506,79 @@ function Pricing() {
   const time = useCountdown(60 * 60 * 24 * 2); // 2 days
   const seats = 27;
   return (
-    <section id="pricing" className="relative mx-auto max-w-4xl px-6 py-24">
+    <section id="pricing" className="relative mx-auto max-w-6xl px-6 py-24">
       <Reveal>
         <SectionKicker>Оффер</SectionKicker>
-        <SectionTitle>Прими решение</SectionTitle>
+        <SectionTitle>Выбери свой тариф</SectionTitle>
       </Reveal>
 
       <Reveal className="mt-14">
-        <div className="glass relative overflow-hidden rounded-[2rem] p-6 md:p-10">
-          <div className="pointer-events-none absolute -inset-1 -z-10 rounded-[2rem] bg-[radial-gradient(circle_at_top,rgba(245,197,66,0.35),transparent_70%)]" />
-          <div className="pointer-events-none absolute inset-0 opacity-60 grid-bg" />
-
-          <div className="relative">
-            <div className="mb-6 flex flex-wrap items-center gap-3">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[color:var(--accent)] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white shadow-[0_0_25px_rgba(255,45,45,0.75)]">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-white" /> Ограниченный оффер
-              </span>
-              <span className="rounded-full border border-border/60 bg-white/5 px-3 py-1 text-xs text-foreground/80">Осталось {seats} мест</span>
-            </div>
-
-            <div className="grid gap-8 md:grid-cols-2 md:items-center">
-              <div>
-                <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-foreground/90">Доступ в телеграм канал</h3>
-                <div className="mt-3 flex items-end gap-2">
-                  <span className="text-6xl font-extrabold tracking-tight text-gold">0</span>
-                  <span className="pb-2 text-sm text-muted-foreground">руб.</span>
-                </div>
-                <p className="mt-3 text-sm text-muted-foreground">Заходи бесплатно — получи связки, оферы и окружение.</p>
-
-                {/* countdown */}
-                <div className="mt-6 grid max-w-xs grid-cols-4 gap-2">
-                  {[
-                    { l: "дн", v: time.d },
-                    { l: "ч", v: time.h },
-                    { l: "мин", v: time.m },
-                    { l: "сек", v: time.s },
-                  ].map((t) => (
-                    <div key={t.l} className="glass rounded-xl px-2 py-2 text-center">
-                      <div className="text-lg font-extrabold tabular-nums">{String(t.v).padStart(2, "0")}</div>
-                      <div className="text-[10px] uppercase tracking-widest text-muted-foreground">{t.l}</div>
-                    </div>
-                  ))}
-                </div>
-
-                <a
-                  href={TG}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-pill btn-pill-gold group relative mt-8 w-full overflow-hidden shadow-[0_0_60px_-10px_rgba(245,197,66,0.7)]"
-                >
-                  <span className="relative z-10 inline-flex items-center gap-2">Перейти в Telegram <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
-                </a>
+        <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[color:var(--accent)] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white shadow-[0_0_25px_rgba(255,45,45,0.75)]">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-white" /> Ограниченный оффер
+          </span>
+          <span className="rounded-full border border-border/60 bg-white/5 px-3 py-1 text-xs text-foreground/80">Осталось {seats} мест</span>
+          <div className="flex items-center gap-2">
+            {[
+              { l: "дн", v: time.d },
+              { l: "ч", v: time.h },
+              { l: "мин", v: time.m },
+              { l: "сек", v: time.s },
+            ].map((t) => (
+              <div key={t.l} className="glass rounded-lg px-2 py-1 text-center min-w-[42px]">
+                <div className="text-sm font-extrabold tabular-nums leading-none">{String(t.v).padStart(2, "0")}</div>
+                <div className="text-[9px] uppercase tracking-widest text-muted-foreground">{t.l}</div>
               </div>
-
-              <div>
-                <div className="mb-4 flex items-center gap-3 text-xs uppercase tracking-[0.16em] text-muted-foreground">
-                  <span className="h-px flex-1 bg-border" /> что входит <span className="h-px flex-1 bg-border" />
-                </div>
-                <ul className="space-y-3">
-                  {included.map((it, i) => (
-                    <motion.li
-                      key={it}
-                      initial={{ opacity: 0, x: 10 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: i * 0.06 }}
-                      className="flex items-start gap-3 rounded-2xl border border-border/50 bg-white/[0.02] p-3.5"
-                    >
-                      <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#f5c542]/20">
-                        <svg viewBox="0 0 24 24" className="h-3 w-3 fill-none stroke-[#f5c542]" strokeWidth={3}>
-                          <path d="M5 12l4 4 10-10" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </span>
-                      <span className="text-sm text-foreground/90">{it}</span>
-                    </motion.li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+            ))}
           </div>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {tiers.map((tier) => (
+            <motion.div
+              key={tier.name}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className={`glass relative overflow-hidden rounded-[2rem] p-8 ${tier.highlight ? "ring-1 ring-[#f5c542]/50" : ""}`}
+            >
+              {tier.highlight && (
+                <>
+                  <div className="pointer-events-none absolute -inset-1 -z-10 rounded-[2rem] bg-[radial-gradient(circle_at_top,rgba(245,197,66,0.35),transparent_70%)]" />
+                  <span className="absolute right-6 top-6 rounded-full bg-gold px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-black">Хит</span>
+                </>
+              )}
+              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-foreground/90">{tier.name}</h3>
+              <p className="mt-2 text-sm text-muted-foreground">{tier.tagline}</p>
+              <div className="mt-5 flex items-end gap-2">
+                <span className={`text-5xl font-extrabold tracking-tight ${tier.highlight ? "text-gold" : "text-foreground"}`}>{tier.price}</span>
+                <span className="pb-2 text-sm text-muted-foreground">₽</span>
+              </div>
+
+              <ul className="mt-6 space-y-3">
+                {tier.features.map((f) => (
+                  <li key={f} className="flex items-start gap-3 text-sm text-foreground/90">
+                    <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#f5c542]/20">
+                      <svg viewBox="0 0 24 24" className="h-3 w-3 fill-none stroke-[#f5c542]" strokeWidth={3}>
+                        <path d="M5 12l4 4 10-10" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                    <span>{f}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <a
+                href={TG}
+                target="_blank"
+                rel="noreferrer"
+                className={`btn-pill group relative mt-8 w-full overflow-hidden ${tier.highlight ? "btn-pill-gold shadow-[0_0_60px_-10px_rgba(245,197,66,0.7)]" : "btn-pill-light"}`}
+              >
+                <span className="relative z-10 inline-flex items-center gap-2">Купить <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+              </a>
+            </motion.div>
+          ))}
         </div>
       </Reveal>
     </section>
@@ -573,7 +590,10 @@ function Footer() {
   return (
     <footer className="border-t border-border/60">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-8 text-xs text-muted-foreground md:flex-row">
-        <div className="font-bold tracking-tight text-foreground">ZARGAROV</div>
+        <div className="text-center md:text-left">
+          <div className="font-bold tracking-tight text-foreground">Заргаров Виталий Игоревич</div>
+          <div className="text-muted-foreground">ИНН 025610813129</div>
+        </div>
         <div>© {new Date().getFullYear()} · Все права защищены</div>
       </div>
     </footer>
