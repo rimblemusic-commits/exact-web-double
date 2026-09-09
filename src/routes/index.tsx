@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, useInView, useScroll, useSpring, AnimatePresence } from "framer-motion";
 import { ChevronDown, Star, Zap, Smartphone, Clock, GraduationCap, ArrowRight, Send, ShieldCheck, TrendingUp, Users, Sparkles } from "lucide-react";
+import { SiteFooter } from "@/components/site-footer";
 
 const heroSplit = "/hero-split.jpg";
 const zargarovDesert = "/zargarov-desert.jpg";
@@ -101,7 +102,7 @@ function Landing() {
       <TrustStrip />
       <FAQ />
       <Pricing />
-      <Footer />
+      <SiteFooter />
 
       <FloatingCTA />
     </div>
@@ -582,21 +583,6 @@ function Pricing() {
         </div>
       </Reveal>
     </section>
-  );
-}
-
-/* ---------------- FOOTER ---------------- */
-function Footer() {
-  return (
-    <footer className="border-t border-border/60">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-8 text-xs text-muted-foreground md:flex-row">
-        <div className="text-center md:text-left">
-          <div className="font-bold tracking-tight text-foreground">Заргаров Виталий Игоревич</div>
-          <div className="text-muted-foreground">ИНН 025610813129</div>
-        </div>
-        <div>© {new Date().getFullYear()} · Все права защищены</div>
-      </div>
-    </footer>
   );
 }
 
