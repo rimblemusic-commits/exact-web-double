@@ -1,6 +1,7 @@
 # Roadmap
 
-- [ ] Parse the uploaded offer PDF exactly
-- [ ] Add the public /offer page with all 12 sections and SEO
-- [ ] Add the Offer link to the existing footer
-- [ ] Verify direct access, footer link, content completeness, and mobile layout
+- [ ] Build all nine «ВЕРШИНА» chapters from the uploaded specifications
+- [ ] Add editable site configuration, working calculator, navigation, and saved presentation progress
+- [ ] Apply the black-chrome art direction, responsive layouts, and reduced-motion support
+- [ ] Preserve and verify the existing public offer page and footer link
+- [ ] Verify calculator rules, prices, direct routes, desktop/mobile layouts, and runtime health
