@@ -28,7 +28,7 @@ export function PricingSection() {
                   {tier.highlighted ? <span className="border border-chrome-dark px-2.5 py-1 text-[9px] font-semibold uppercase tracking-widest text-chrome-highlight">Основной</span> : null}
                 </div>
 
-                <p className="mt-10 font-display text-[clamp(2.7rem,4.5vw,4.8rem)] font-bold leading-none tracking-[-0.065em] text-foreground">{formatRubles(tier.price)}</p>
+                <p className="mt-10 whitespace-nowrap font-display text-[clamp(2rem,3.2vw,4rem)] font-bold leading-none tracking-[-0.065em] text-foreground">{formatRubles(tier.price)}</p>
                 <p className="mt-5 min-h-12 text-sm leading-6 text-muted-foreground">{tier.description}</p>
 
                 {tier.features.length ? (

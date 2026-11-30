@@ -82,6 +82,10 @@
     background: var(--background);
   }
 
+  section[id] {
+    scroll-margin-top: 76px;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);

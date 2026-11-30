@@ -8,3 +8,8 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Architecture
+
+- Build the landing page as nine chapter components under `src/components/landing`, with editable product content in `src/config` so each chapter can keep a distinct composition without duplicating commercial facts.
+- Keep calculator formulas in `src/lib/calculator.ts` with focused Vitest coverage, and keep presentation progress client-side because the current experience requires no backend persistence.

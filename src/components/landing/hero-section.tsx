@@ -26,6 +26,7 @@ export function HeroSection() {
       </motion.div>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--background)_0%,color-mix(in_oklab,var(--background)_88%,transparent)_35%,transparent_72%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(0deg,var(--background)_0%,transparent_32%)]" />
+      <div className="absolute inset-0 bg-background/30 md:bg-transparent" />
       <div className="film-grain absolute inset-0" />
 
       <motion.div style={{ y: reduceMotion ? 0 : copyY }} className="relative z-10 mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-14">
@@ -37,7 +38,7 @@ export function HeroSection() {
           <motion.span initial={reduceMotion ? false : { opacity: 0, y: 45 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.12, ease: [0.22, 1, 0.36, 1] }} className="block text-[clamp(2rem,4.8vw,5.1rem)] text-foreground">
             Арбитраж —
           </motion.span>
-          <motion.span initial={reduceMotion ? false : { opacity: 0, y: 65 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.05, delay: 0.22, ease: [0.22, 1, 0.36, 1] }} className="text-chrome block text-[clamp(3.5rem,9.2vw,10rem)]">
+          <motion.span initial={reduceMotion ? false : { opacity: 0, y: 65 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.05, delay: 0.22, ease: [0.22, 1, 0.36, 1] }} className="text-chrome block text-[clamp(2.65rem,9.2vw,10rem)]">
             Вершина
           </motion.span>
           <motion.span initial={reduceMotion ? false : { opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.34, ease: [0.22, 1, 0.36, 1] }} className="mt-3 block max-w-5xl text-[clamp(1.8rem,4.4vw,4.7rem)] text-foreground">
