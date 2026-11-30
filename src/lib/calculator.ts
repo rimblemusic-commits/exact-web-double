@@ -15,3 +15,7 @@ export function clientsForGoal(goal: number, rewardPerClient: number) {
 export function formatRubles(value: number) {
   return `${Math.round(value).toLocaleString("ru-RU")} ₽`;
 }
+
+export function sumSelectedOffers(offers: ReadonlyArray<{ id: string; reward: number }>, selected: ReadonlySet<string>) {
+  return offers.reduce((sum, offer) => (selected.has(offer.id) ? sum + offer.reward : sum), 0);
+}

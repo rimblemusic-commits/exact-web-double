@@ -7,6 +7,7 @@ import { CalculatorSection } from "./calculator-section";
 import { EpilogueSection } from "./epilogue-section";
 import { ChapterRail, Header } from "./header";
 import { HeroSection } from "./hero-section";
+import { OffersCalculatorSection } from "./offers-calculator-section";
 import { MechanismSection } from "./mechanism-section";
 import { OfferSection } from "./offer-section";
 import { PricingSection } from "./pricing-section";
@@ -32,6 +33,7 @@ export function Landing() {
         <SystemSection />
         <PricingSection />
         <CalculatorSection />
+        <OffersCalculatorSection />
         <ValueSection />
         <OfferSection unlocked={unlocked} nextChapterId={nextChapterId} />
         <EpilogueSection />
