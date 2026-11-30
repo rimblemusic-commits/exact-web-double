@@ -51,7 +51,7 @@ export function HeroSection() {
             Только то, что работает. Только то, что приносит прибыль.<br className="hidden sm:block" /> Освой официальную модель арбитража на РКО — без стартовых вложений, с телефона.
           </p>
           <div className="mt-8 flex flex-col gap-3 min-[440px]:flex-row">
-            <ReusableButton href={siteConfig.telegramUrl} external className="min-[440px]:min-w-48">Вступить бесплатно</ReusableButton>
+            <ReusableButton href={siteConfig.telegramUrl} external className="min-[440px]:min-w-48">ВСТУПИТЬ</ReusableButton>
             <ReusableButton href="#mechanism" variant="secondary" className="min-[440px]:min-w-48">Как это работает</ReusableButton>
           </div>
         </motion.div>
