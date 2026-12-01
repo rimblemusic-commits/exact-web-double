@@ -173,3 +173,12 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@utility text-guarantee {
+  color: oklch(0.56 0.2 25);
+  text-shadow: 0 0 14px color-mix(in oklab, oklch(0.56 0.2 25) 55%, transparent);
+}
+@utility brand-line {
+  background: oklch(0.5 0.2 25);
+  box-shadow: 0 0 10px oklch(0.5 0.2 25 / 0.6), 0 0 2px oklch(0.6 0.2 25);
+}

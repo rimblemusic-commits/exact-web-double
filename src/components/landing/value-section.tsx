@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { siteConfig } from "@/config/site";
+import valueSculpture from "@/assets/value-core-sculpture.jpg";
 import { cn } from "@/lib/utils";
 import { ChapterHeading, ReusableButton, Reveal } from "./ui";
 
@@ -20,9 +21,9 @@ export function ValueSection() {
             whileInView={{ opacity: 0.8, scale: 1 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 1.8, ease: [0.22, 1, 0.36, 1] }}
-            className="mountain-mask pointer-events-none absolute left-1/2 top-1/2 h-[92%] w-full max-w-3xl -translate-x-1/2 -translate-y-1/2"
+            className="pointer-events-none [mask-image:radial-gradient(ellipse_at_center,black_45%,transparent_75%)] absolute left-1/2 top-1/2 h-[92%] w-full max-w-3xl -translate-x-1/2 -translate-y-1/2"
           >
-            <img src={siteConfig.images.mountain} alt="Вершина, объединяющая элементы системы" loading="lazy" width={1600} height={1200} className="h-full w-full object-cover object-[70%_center]" />
+            <img src={valueSculpture} alt="Четыре металлических элемента вокруг центрального источника света" loading="lazy" width={1600} height={1200} className="h-full w-full object-cover" />
           </motion.div>
 
           <div className="relative grid gap-14 py-12 sm:grid-cols-2 lg:h-full lg:grid-rows-2 lg:gap-x-32 lg:gap-y-64 lg:py-0">

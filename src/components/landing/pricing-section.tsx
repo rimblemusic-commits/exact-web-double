@@ -29,6 +29,7 @@ export function PricingSection() {
                 </div>
 
                 <p className="mt-10 whitespace-nowrap font-display text-[clamp(2rem,3.2vw,4rem)] font-bold leading-none tracking-[-0.065em] text-foreground">{formatRubles(tier.price)}</p>
+                {tier.guarantee ? <p className="text-guarantee mt-3 font-display text-[11px] font-bold uppercase tracking-[0.22em]">Гарантия</p> : null}
                 <p className="mt-5 min-h-12 text-sm leading-6 text-muted-foreground">{tier.description}</p>
 
                 {tier.features.length ? (

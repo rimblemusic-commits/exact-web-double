@@ -6,8 +6,8 @@ describe("pricing rules", () => {
     expect(tiers[0]?.price).toBe(20000);
   });
 
-  it("keeps mentoring at 55 000 ₽", () => {
-    expect(tiers[1]?.price).toBe(55000);
+  it("keeps mentoring at 75 000 ₽", () => {
+    expect(tiers[1]?.price).toBe(75000);
   });
 
   it("keeps VIP at 150 000 ₽ with enrolment closed", () => {

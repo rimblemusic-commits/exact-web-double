@@ -2,7 +2,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { LockKeyhole } from "lucide-react";
 import { siteConfig, type ChapterId } from "@/config/site";
 import { tiers } from "@/config/pricing";
-import { formatRubles } from "@/lib/calculator";
 import { ReusableButton, Reveal } from "./ui";
 
 export function OfferSection({ unlocked, nextChapterId }: { unlocked: boolean; nextChapterId: ChapterId }) {
@@ -42,11 +41,13 @@ export function OfferSection({ unlocked, nextChapterId }: { unlocked: boolean; n
                 <p className="mt-7 max-w-xl text-base leading-7 text-chrome-mid">Ты прошёл всю презентацию и познакомился с системой. Теперь можешь сделать следующий шаг на специальных условиях.</p>
               </Reveal>
 
-              <Reveal delay={0.22} className="mt-14 max-w-3xl">
+              <Reveal delay={0.22} className="mx-auto mt-14 max-w-3xl">
                 <div className="metal-panel rounded-lg border border-chrome-dark p-6 text-center shadow-[0_35px_100px_-45px_var(--chrome-dark)] sm:p-10">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">Специальное предложение</p>
                   <h3 className="mt-4 font-display text-lg font-semibold uppercase tracking-[-0.03em]">Наставничество</h3>
-                  <p className="mt-5 font-display text-[clamp(3.4rem,8vw,7rem)] font-bold leading-none tracking-[-0.07em] text-foreground">{formatRubles(mentoring.price)}</p>
+                  <p className="text-chrome mt-6 font-display text-[clamp(2.6rem,8vw,6.5rem)] font-extrabold leading-none tracking-[-0.06em] drop-shadow-[0_0_28px_color-mix(in_oklab,var(--chrome-highlight)_22%,transparent)]">3 000 ₽<span className="mt-2 block text-[0.32em] tracking-[0.04em]">/ месяц</span></p>
+                  <p className="text-guarantee mt-8 font-display text-sm font-bold uppercase tracking-[0.26em]">Гарантия</p>
+                  <p className="mt-5 text-sm text-chrome-mid">Или 55 000 ₽ — единоразовая оплата</p>
                   <ReusableButton href={siteConfig.telegramUrl} external className="mt-8 w-full sm:min-w-80 sm:w-auto">Забрать своё место</ReusableButton>
                   <p className="mt-5 text-xs leading-5 text-muted-foreground">Переход в Telegram для обсуждения участия и условий наставничества.</p>
                 </div>

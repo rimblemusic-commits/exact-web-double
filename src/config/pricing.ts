@@ -4,6 +4,7 @@ export const tiers = [
     number: "01",
     name: "Самостоятельный",
     price: 20000,
+    guarantee: false,
     description: "Обучение, материалы и инструменты для самостоятельного освоения модели.",
     features: [
       "Обучающие материалы",
@@ -19,7 +20,8 @@ export const tiers = [
     id: "mentoring",
     number: "02",
     name: "Наставничество",
-    price: 55000,
+    price: 75000,
+    guarantee: true,
     description: "Обучение с персональной работой с наставником.",
     features: [
       "Всё, что входит в самостоятельный формат",
@@ -36,6 +38,7 @@ export const tiers = [
     number: "03",
     name: "VIP / Персональное сопровождение",
     price: 150000,
+    guarantee: true,
     description: "Персональный формат сопровождения.",
     features: [],
     cta: "Набор закрыт",
