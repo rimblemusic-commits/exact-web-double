@@ -55,7 +55,7 @@ export function EpilogueSection() {
           <Reveal>
             <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-chrome-mid">Так начинается твоё восхождение</p>
             <div className="mx-auto mt-8 h-16 w-px bg-[linear-gradient(transparent,var(--chrome-highlight))]" />
-            <p className="mt-8 font-display text-[clamp(3rem,8vw,8.5rem)] font-extrabold uppercase leading-none tracking-[-0.075em] text-chrome">Вершина</p>
+            <p className="mt-8 font-display text-[clamp(3rem,8vw,8.5rem)] font-extrabold uppercase leading-none tracking-[-0.075em] text-chrome"><span className="neon-underline">Вершина</span></p>
             <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.3em] text-chrome-mid">Zargarov</p>
             <p className="mt-12 font-display text-xl font-semibold uppercase tracking-[-0.03em] text-foreground sm:text-2xl">Увидимся наверху.</p>
           </Reveal>

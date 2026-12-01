@@ -30,7 +30,7 @@ export function Header({ activeChapter }: { activeChapter: ChapterId }) {
       <header className={cn("fixed inset-x-0 top-0 z-40 border-b transition-all duration-500", scrolled ? "border-border bg-background/85 backdrop-blur-xl" : "border-transparent bg-transparent")}>
         <div className="mx-auto grid h-[76px] max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-8 lg:flex lg:justify-between">
           <a href="#gates" className="group flex min-w-0 items-center gap-3" aria-label="ВЕРШИНА — к началу">
-            <span className="relative inline-block min-w-0 pb-1.5"><span className="block truncate font-display text-xl font-extrabold uppercase tracking-[-0.08em] text-foreground sm:text-2xl">Вершина</span><span aria-hidden className="brand-line absolute bottom-0 left-0 h-[2px] w-[70%]" /></span>
+            <span className="neon-underline font-display text-xl font-extrabold uppercase tracking-[-0.08em] text-foreground sm:text-2xl">Вершина</span>
             <span className="hidden h-5 w-px bg-line-strong sm:block" />
             <span className="hidden text-[9px] font-semibold uppercase tracking-[0.2em] text-muted-foreground sm:block">Zargarov</span>
           </a>
@@ -66,7 +66,7 @@ export function Header({ activeChapter }: { activeChapter: ChapterId }) {
         {menuOpen ? (
           <motion.div className="fixed inset-0 z-50 bg-background/98 backdrop-blur-2xl" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
             <div className="flex h-[76px] items-center justify-between border-b border-border px-5 sm:px-8">
-              <span className="font-display text-xl font-extrabold uppercase tracking-[-0.06em]">Вершина</span>
+              <span className="neon-underline font-display text-xl font-extrabold uppercase tracking-[-0.06em]">Вершина</span>
               <button type="button" onClick={() => setMenuOpen(false)} className="grid h-10 w-10 place-items-center rounded-sm border border-line-strong" aria-label="Закрыть навигацию">
                 <X className="h-5 w-5" />
               </button>

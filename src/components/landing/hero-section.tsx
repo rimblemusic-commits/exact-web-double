@@ -39,7 +39,7 @@ export function HeroSection() {
             Арбитраж —
           </motion.span>
           <motion.span initial={reduceMotion ? false : { opacity: 0, y: 65 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.05, delay: 0.22, ease: [0.22, 1, 0.36, 1] }} className="text-chrome block text-[clamp(2.65rem,9.2vw,10rem)]">
-            Вершина
+            <span className="neon-underline">Вершина</span>
           </motion.span>
           <motion.span initial={reduceMotion ? false : { opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.34, ease: [0.22, 1, 0.36, 1] }} className="mt-3 block max-w-5xl text-[clamp(1.8rem,4.4vw,4.7rem)] text-foreground">
             денежного потока
