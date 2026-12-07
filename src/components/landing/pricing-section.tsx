@@ -2,6 +2,7 @@ import { Check } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { formatRubles } from "@/lib/calculator";
 import { cn } from "@/lib/utils";
+import { MentoringDetails } from "./mentoring-details";
 import { ChapterHeading, ReusableButton, Reveal } from "./ui";
 
 export function PricingSection() {
@@ -44,6 +45,8 @@ export function PricingSection() {
                 ) : (
                   <div className="mt-8 border-t border-line-strong pt-7 text-sm leading-6 text-muted-foreground">Состав тарифа уточняется при открытии набора.</div>
                 )}
+
+                {tier.id === "mentoring" ? <MentoringDetails /> : null}
 
                 <div className="mt-auto pt-9">
                   {tier.closed ? (
