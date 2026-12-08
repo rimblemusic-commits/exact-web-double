@@ -335,12 +335,12 @@ function Presentation() {
 
       <header className="relative overflow-hidden border-b border-line-strong px-6 pb-14 pt-14 sm:px-10 sm:pb-20 sm:pt-20 lg:px-16">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,var(--surface-2),transparent_62%)] opacity-70" />
-        <DialogHeader className="relative text-left">
+        <DialogHeader className="@container relative text-left">
           <motion.p className="font-display text-[10px] font-semibold uppercase tracking-[0.2em] text-chrome-dark" initial={still ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
             02 / Тариф
           </motion.p>
           <DialogTitle asChild>
-            <motion.h2 className="text-chrome mt-5 font-display text-[clamp(2.2rem,8vw,7rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.06em]"
+            <motion.h2 className="text-chrome mt-5 whitespace-nowrap font-display text-[7.4cqi] font-extrabold uppercase leading-[0.95] tracking-[-0.06em]"
               initial={still ? false : { opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 0.25, ease }}>
               {mentoringDetails.eyebrow}
             </motion.h2>
