@@ -14,6 +14,7 @@ import { PricingSection } from "./pricing-section";
 import { ResultsSection } from "./results-section";
 import { SystemSection } from "./system-section";
 import { ValueSection } from "./value-section";
+import { ChapterTransition } from "./ui";
 
 export function Landing() {
   const { scrollYProgress } = useScroll();
@@ -28,13 +29,20 @@ export function Landing() {
       <ChapterRail activeChapter={activeChapter} />
       <main>
         <HeroSection />
+        <ChapterTransition />
         <MechanismSection />
+        <ChapterTransition />
         <ResultsSection />
+        <ChapterTransition />
         <SystemSection />
+        <ChapterTransition />
         <PricingSection />
+        <ChapterTransition />
         <CalculatorSection />
         <OffersCalculatorSection />
+        <ChapterTransition />
         <ValueSection />
+        <ChapterTransition />
         <OfferSection unlocked={unlocked} nextChapterId={nextChapterId} />
         <EpilogueSection />
       </main>

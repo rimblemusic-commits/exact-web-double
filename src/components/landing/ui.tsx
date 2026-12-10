@@ -91,14 +91,14 @@ export function ReusableButton({
       onClick={onClick}
       className={cn(
         "group inline-flex min-h-12 items-center justify-center gap-3 rounded-sm px-6 py-3 text-center font-display text-[11px] font-bold uppercase tracking-[0.08em] transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background",
-        variant === "primary" && "bg-primary text-primary-foreground hover:bg-chrome-highlight",
+        variant === "primary" && "metal-cta hover:shadow-[0_24px_60px_-20px_var(--chrome-mid)] active:scale-[0.98]",
         variant === "secondary" && "border border-line-strong bg-background/20 text-foreground backdrop-blur-sm hover:border-chrome-mid hover:bg-surface/60",
         variant === "ghost" && "text-muted-foreground hover:text-foreground",
         className,
       )}
     >
-      <span>{children}</span>
-      <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+      <span className="relative z-10">{children}</span>
+      <ArrowUpRight className="relative z-10 h-4 w-4 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
     </a>
   );
 }
@@ -114,6 +114,21 @@ export function ScrollCue({ label = "Продолжить путь" }: { label?:
           transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut" }}
         />
       </span>
+    </div>
+  );
+}
+
+export function ChapterTransition() {
+  return (
+    <div aria-hidden className="relative mx-auto flex h-24 max-w-[1500px] items-center px-5 sm:px-8 lg:px-14">
+      <motion.span
+        initial={{ scaleX: 0, opacity: 0 }}
+        whileInView={{ scaleX: 1, opacity: 1 }}
+        viewport={{ once: true, margin: "-10%" }}
+        transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
+        className="h-px w-full origin-center bg-[linear-gradient(90deg,transparent,var(--line-strong)_20%,var(--chrome-mid)_50%,var(--line-strong)_80%,transparent)]"
+      />
+      <span className="absolute left-1/2 h-1.5 w-1.5 -translate-x-1/2 rotate-45 border border-chrome-mid bg-background" />
     </div>
   );
 }

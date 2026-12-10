@@ -19,7 +19,7 @@ export function PricingSection() {
         <div className="mt-20 grid items-stretch gap-5 lg:grid-cols-3 lg:gap-6">
           {siteConfig.tiers.map((tier, index) => (
             <Reveal key={tier.id} delay={index * 0.1} className={cn(tier.highlighted && "lg:-translate-y-5")}>
-              <article className={cn("relative flex h-full min-h-[540px] flex-col overflow-hidden rounded-lg border p-6 sm:p-8", tier.highlighted ? "metal-panel border-chrome-dark shadow-[0_30px_90px_-45px_var(--chrome-dark)]" : "border-line-strong bg-surface/55")}>
+              <article className={cn("lift-card relative flex h-full min-h-[540px] flex-col rounded-lg border p-6 sm:p-8", tier.highlighted ? "chrome-border-glow metal-panel border-chrome-dark shadow-[0_30px_90px_-45px_var(--chrome-dark)]" : "border-line-strong bg-surface/55")}>
                 {tier.highlighted ? <div className="absolute inset-x-16 top-0 h-px bg-chrome-highlight shadow-[0_0_24px_var(--chrome-dark)]" /> : null}
                 <div className="flex items-start justify-between gap-4">
                   <div>
