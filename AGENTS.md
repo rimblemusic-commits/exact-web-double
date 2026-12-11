@@ -13,3 +13,4 @@
 
 - Build the landing page as nine chapter components under `src/components/landing`, with editable product content in `src/config` so each chapter can keep a distinct composition without duplicating commercial facts.
 - Keep calculator formulas in `src/lib/calculator.ts` with focused Vitest coverage, and keep presentation progress client-side because the current experience requires no backend persistence.
+- Use `cinematic-scene.tsx` for reusable scroll-linked image cameras and the four-element assembly; use lightweight Framer Motion and CDN image pointers rather than a WebGL dependency to keep mobile scrolling native.

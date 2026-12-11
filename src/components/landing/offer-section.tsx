@@ -3,6 +3,7 @@ import { LockKeyhole } from "lucide-react";
 import { siteConfig, type ChapterId } from "@/config/site";
 import { tiers } from "@/config/pricing";
 import { ReusableButton, Reveal } from "./ui";
+import threshold from "@/assets/vershina-threshold.jpg.asset.json";
 
 export function OfferSection({ unlocked, nextChapterId }: { unlocked: boolean; nextChapterId: ChapterId }) {
   const mentoring = tiers[1];
@@ -11,8 +12,8 @@ export function OfferSection({ unlocked, nextChapterId }: { unlocked: boolean; n
     <section id="decision" className="relative min-h-[100svh] overflow-hidden border-t border-border py-28 sm:py-36">
       <div className="absolute inset-0">
         <motion.img
-          src={siteConfig.images.mountain}
-          alt="Чёрно-хромированная вершина финальной главы"
+          src={threshold.url}
+          alt="Металлический портал финальной главы"
           loading="lazy"
           width={1600}
           height={1200}

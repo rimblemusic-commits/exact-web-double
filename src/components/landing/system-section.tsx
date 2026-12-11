@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { siteConfig } from "@/config/site";
 import { ChapterHeading, ReusableButton, Reveal } from "./ui";
+import assembly from "@/assets/vershina-assembly.jpg.asset.json";
+import { CinematicScene } from "./cinematic-scene";
 
 export function SystemSection() {
   const left = [siteConfig.system[0], siteConfig.system[2]];
@@ -30,20 +32,7 @@ export function SystemSection() {
             </div>
 
             <Reveal className="relative order-first lg:order-none" y={50}>
-              <div className="mountain-mask relative mx-auto h-[420px] max-w-[520px] sm:h-[560px] lg:h-[680px]">
-                <motion.img
-                  src={siteConfig.images.mountain}
-                  alt="Центральная вершина системы ВЕРШИНА"
-                  loading="lazy"
-                  width={1600}
-                  height={1200}
-                  initial={{ scale: 1.08, opacity: 0.4 }}
-                  whileInView={{ scale: 1, opacity: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1.8, ease: [0.22, 1, 0.36, 1] }}
-                  className="h-full w-full object-cover object-[72%_center]"
-                />
-              </div>
+              <CinematicScene src={assembly.url} alt="Металлические элементы единой системы" className="system-orbit" />
               <div className="absolute bottom-[12%] left-1/2 h-px w-24 -translate-x-1/2 bg-chrome-highlight shadow-[0_0_22px_var(--chrome-dark)]" />
             </Reveal>
 

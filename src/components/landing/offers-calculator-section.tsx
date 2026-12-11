@@ -1,4 +1,4 @@
-import { animate, motion, useMotionValue, useTransform } from "framer-motion";
+import { animate, motion, useMotionValue, useTransform, useReducedMotion } from "framer-motion";
 import { Check } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { partnerOffers } from "@/config/offers";
@@ -11,6 +11,7 @@ const TOTAL = sumSelectedOffers(partnerOffers, new Set(partnerOffers.map((o) => 
 const PEAK = "polygon(0% 100%, 12% 78%, 22% 70%, 33% 52%, 42% 40%, 50% 8%, 58% 36%, 66% 46%, 76% 62%, 88% 74%, 100% 100%)";
 
 export function OffersCalculatorSection() {
+  const still = useReducedMotion();
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const total = useMemo(() => sumSelectedOffers(partnerOffers, selected), [selected]);
   const fill = TOTAL ? total / TOTAL : 0;
@@ -18,9 +19,9 @@ export function OffersCalculatorSection() {
   const value = useMotionValue(0);
   const text = useTransform(value, (v) => formatRubles(v));
   useEffect(() => {
-    const c = animate(value, total, { duration: 0.7, ease: [0.22, 1, 0.36, 1] });
+    const c = animate(value, total, { duration: still ? 0 : 0.7, ease: [0.22, 1, 0.36, 1] });
     return () => c.stop();
-  }, [total, value]);
+  }, [total, value, still]);
 
   const toggle = (id: string) =>
     setSelected((prev) => {

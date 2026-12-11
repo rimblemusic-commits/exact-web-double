@@ -1,5 +1,5 @@
-import chromeMountain from "@/assets/chrome-mountain.jpg";
-import mountainPath from "@/assets/mountain-path.jpg";
+import chromeMountain from "@/assets/vershina-cinema.jpg.asset.json";
+import mountainPath from "@/assets/vershina-ascent.jpg.asset.json";
 import { tiers } from "@/config/pricing";
 
 export const siteConfig = {
@@ -7,8 +7,8 @@ export const siteConfig = {
   author: "ZARGAROV",
   telegramUrl: "https://telegram.me/+BV_uXHwGpNBjN2Yy",
   images: {
-    mountain: chromeMountain,
-    path: mountainPath,
+    mountain: chromeMountain.url,
+    path: mountainPath.url,
   },
   navigation: [
     { id: "gates", number: "01", label: "Врата" },

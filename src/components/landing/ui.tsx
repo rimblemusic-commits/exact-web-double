@@ -53,7 +53,7 @@ export function ChapterHeading({
         </div>
       </Reveal>
       <Reveal delay={0.08}>
-        <h2 className="max-w-5xl text-balance font-display text-[clamp(2rem,4.8vw,4.9rem)] font-bold uppercase leading-[1.02] tracking-[-0.045em] text-foreground">
+        <h2 className="max-w-5xl text-balance font-display chapter-title text-[clamp(2rem,4.8vw,4.9rem)] font-bold uppercase leading-[1.02] tracking-[-0.045em] text-foreground">
           {title}
         </h2>
       </Reveal>
@@ -120,7 +120,7 @@ export function ScrollCue({ label = "Продолжить путь" }: { label?:
 
 export function ChapterTransition() {
   return (
-    <div aria-hidden className="relative mx-auto flex h-24 max-w-[1500px] items-center px-5 sm:px-8 lg:px-14">
+    <div aria-hidden className="relative mx-auto flex chapter-crossing h-32 max-w-[1500px] items-center px-5 sm:px-8 lg:px-14">
       <motion.span
         initial={{ scaleX: 0, opacity: 0 }}
         whileInView={{ scaleX: 1, opacity: 1 }}

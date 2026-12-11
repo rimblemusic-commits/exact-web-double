@@ -18,7 +18,7 @@ export function EpilogueSection() {
 
   return (
     <section id="epilogue" ref={ref} className="relative overflow-hidden border-t border-border" aria-label="Мотивационный эпилог">
-      <div className="absolute inset-0">
+      <div className="epilogue-landscape absolute inset-0">
         <motion.img
           src={siteConfig.images.path}
           alt="Каменистая тропа, ведущая от подножия к вершине в облаках"
@@ -26,7 +26,7 @@ export function EpilogueSection() {
           width={1600}
           height={1200}
           style={{ scale: reduceMotion ? 1 : scale, y: reduceMotion ? 0 : y }}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-background/45" />
         <div className="absolute inset-0 bg-[linear-gradient(0deg,var(--background)_0%,transparent_35%,color-mix(in_oklab,var(--background)_40%,transparent)_100%)]" />

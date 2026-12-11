@@ -1,3 +1,4 @@
+import threshold from "@/assets/vershina-threshold.jpg.asset.json";
 import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
 import { motion, useReducedMotion, useScroll, useSpring } from "framer-motion";
 import { useEffect, useRef, useState, type RefObject } from "react";
@@ -186,35 +187,11 @@ function GuaranteeScene({ root, still }: { root: RefObject<HTMLDivElement | null
       onViewportEnter={() => setOn(true)}
       viewport={{ root, once: true, amount: 0.35 }}
     >
-      <div className="relative overflow-hidden rounded-lg border border-line-strong bg-background px-5 pb-10 pt-14 sm:px-12 sm:pb-14 sm:pt-20">
+      <div className="guarantee-stage relative overflow-hidden border-y border-line-strong bg-background px-5 pb-10 pt-14 sm:px-12 sm:pb-14 sm:pt-20">
         {/* stage 1: space and monument */}
         <motion.div className="pointer-events-none absolute inset-0" {...show(0, { scale: 1.12 })}>
-          <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden>
-            <defs>
-              <linearGradient id="g-face" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="var(--surface-2)" />
-                <stop offset="1" stopColor="var(--background)" />
-              </linearGradient>
-              <radialGradient id="g-glow" cx="0.5" cy="0.45" r="0.5">
-                <stop offset="0" stopColor="var(--chrome-highlight)" stopOpacity="0.1" />
-                <stop offset="1" stopColor="var(--background)" stopOpacity="0" />
-              </radialGradient>
-            </defs>
-            <rect width="800" height="500" fill="url(#g-glow)" />
-            <path d="M160 500 L300 90 L400 60 L500 90 L640 500 Z" fill="url(#g-face)" opacity="0.7" />
-            <path d="M250 500 L330 150 L470 150 L550 500 Z" fill="var(--background)" opacity="0.85" />
-            <path d="M160 500 L300 90 L400 60 L500 90 L640 500" fill="none" stroke="var(--chrome-dark)" strokeOpacity="0.6" />
-            <path d="M250 500 L330 150 L470 150 L550 500" fill="none" stroke="var(--chrome-dark)" strokeOpacity="0.4" />
-            {/* stage 2: red light impulse along the edges */}
-            <motion.path d="M160 500 L300 90 L400 60 L500 90 L640 500" fill="none" stroke="var(--signal)" strokeWidth="1.6"
-              style={{ filter: "drop-shadow(0 0 6px var(--signal))" }}
-              initial={{ pathLength: still ? 1 : 0, opacity: still ? 0.6 : 0 }}
-              animate={on ? { pathLength: 1, opacity: 0.75 } : {}}
-              transition={{ duration: 2.2, delay: 0.6, ease: "easeInOut" }} />
-            <motion.path d="M250 500 L330 150 L470 150 L550 500" fill="none" stroke="var(--signal)" strokeWidth="1" strokeOpacity="0.5"
-              initial={{ pathLength: still ? 1 : 0 }} animate={on ? { pathLength: 1 } : {}}
-              transition={{ duration: 2, delay: 1.2, ease: "easeInOut" }} />
-          </svg>
+          <img src={threshold.url} alt="Массивный металлический портал гарантийного условия" loading="lazy" width={1792} height={1008} className="h-full w-full object-cover opacity-80" />
+          <motion.div className="guarantee-impulse" initial={still ? false : { scaleX: 0, opacity: 0 }} animate={on ? { scaleX: 1, opacity: 1 } : {}} transition={{ duration: 2, delay: 0.6, ease }} />
           <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_40%,var(--background)_95%)]" />
         </motion.div>
 
@@ -224,7 +201,7 @@ function GuaranteeScene({ root, still }: { root: RefObject<HTMLDivElement | null
           </motion.p>
 
           {/* stage 3: amount assembled from segments, then one sheen */}
-          <p aria-label="100 000 ₽" className="mt-6 whitespace-nowrap font-display text-[clamp(2.6rem,12vw,9.5rem)] font-extrabold leading-none tracking-[-0.07em]">
+          <p aria-label="100 000 ₽" className="mt-6 whitespace-nowrap font-display text-[clamp(2rem,10vw,8.5rem)] font-extrabold leading-none tracking-[-0.07em]">
             {digits.map((ch, i) => (
               <motion.span
                 key={i}

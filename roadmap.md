@@ -8,3 +8,7 @@
 - [x] Add the mentoring details dialog with five supplied benefits and transparent guarantee-terms disclosure
 - [x] Verify mentoring dialog interactions, mobile layout, unchanged tariffs, tests, and runtime health
 - [ ] Replace the guarantee-terms disclosure with exact terms when the user supplies the deadline, eligibility and income criteria, program requirements, and non-achievement procedure
+
+## Art direction 2.0
+- [ ] Recompose all nine chapters with four signature cinematic moments
+- [ ] Verify desktop, tablet, mobile, reduced motion, calculators, mentoring and public offer
