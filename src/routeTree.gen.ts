@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as OfferRouteImport } from './routes/offer'
+import { Route as CasesNumberRouteImport } from './routes/cases.$number'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +23,40 @@ const OfferRoute = OfferRouteImport.update({
   path: '/offer',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesNumberRoute = CasesNumberRouteImport.update({
+  id: '/cases/$number',
+  path: '/cases/$number',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/offer': typeof OfferRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/offer': typeof OfferRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/offer': typeof OfferRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/offer'
+  fullPaths: '/' | '/offer' | '/cases/$number'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/offer'
-  id: '__root__' | '/' | '/offer'
+  to: '/' | '/offer' | '/cases/$number'
+  id: '__root__' | '/' | '/offer' | '/cases/$number'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   OfferRoute: typeof OfferRoute
+  CasesNumberRoute: typeof CasesNumberRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OfferRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/$number': {
+      id: '/cases/$number'
+      path: '/cases/$number'
+      fullPath: '/cases/$number'
+      preLoaderRoute: typeof CasesNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   OfferRoute: OfferRoute,
+  CasesNumberRoute: CasesNumberRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
