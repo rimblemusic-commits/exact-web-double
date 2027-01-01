@@ -30,6 +30,8 @@ export function EpilogueSection() {
         />
         <div className="absolute inset-0 bg-background/45" />
         <div className="absolute inset-0 bg-[linear-gradient(0deg,var(--background)_0%,transparent_35%,color-mix(in_oklab,var(--background)_40%,transparent)_100%)]" />
+        <div className="fog-layer absolute inset-x-[-20%] bottom-0 h-2/3 motion-reduce:hidden" />
+        <div className="fog-layer absolute inset-x-[-20%] top-1/4 h-1/2 opacity-60 [animation-duration:45s] [animation-direction:alternate-reverse] motion-reduce:hidden" />
         <div className="film-grain absolute inset-0" />
       </div>
 

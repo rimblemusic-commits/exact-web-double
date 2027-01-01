@@ -10,11 +10,19 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as OfferRouteImport } from './routes/offer'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as CasesNumberRouteImport } from './routes/cases.$number'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OfferRoute = OfferRouteImport.update({
@@ -22,31 +30,54 @@ const OfferRoute = OfferRouteImport.update({
   path: '/offer',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesNumberRoute = CasesNumberRouteImport.update({
+  id: '/cases/$number',
+  path: '/cases/$number',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
   '/offer': typeof OfferRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
   '/offer': typeof OfferRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
   '/offer': typeof OfferRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/cases/$number': typeof CasesNumberRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/offer'
+  fullPaths: '/' | '/auth' | '/offer' | '/reset-password' | '/cases/$number'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/offer'
-  id: '__root__' | '/' | '/offer'
+  to: '/' | '/auth' | '/offer' | '/reset-password' | '/cases/$number'
+  id:
+    '__root__' | '/' | '/auth' | '/offer' | '/reset-password' | '/cases/$number'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthRoute: typeof AuthRoute
   OfferRoute: typeof OfferRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
+  CasesNumberRoute: typeof CasesNumberRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -58,6 +89,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/offer': {
       id: '/offer'
       path: '/offer'
@@ -65,12 +103,29 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OfferRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases/$number': {
+      id: '/cases/$number'
+      path: '/cases/$number'
+      fullPath: '/cases/$number'
+      preLoaderRoute: typeof CasesNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthRoute: AuthRoute,
   OfferRoute: OfferRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
+  CasesNumberRoute: CasesNumberRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

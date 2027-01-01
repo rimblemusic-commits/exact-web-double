@@ -21,7 +21,7 @@ export function MechanismSection() {
         />
 
         <div className="relative mt-20 grid gap-12 md:grid-cols-2 lg:mt-28 lg:grid-cols-4 lg:gap-6">
-          <motion.div initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }} className="absolute left-0 right-0 top-[86px] hidden h-px origin-left bg-[linear-gradient(90deg,transparent,var(--chrome-dark),var(--chrome-highlight),var(--chrome-dark),transparent)] lg:block" />
+          <motion.div initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }} className="absolute left-0 right-0 top-[86px] hidden h-px origin-left bg-[linear-gradient(90deg,transparent,var(--chrome-dark),var(--chrome-highlight),var(--chrome-dark),transparent)] lg:block"><span className="pulse-dot motion-reduce:hidden" /></motion.div>
           {siteConfig.mechanism.map((step, index) => {
             const Icon = icons[index] ?? FileCheck2;
             return (

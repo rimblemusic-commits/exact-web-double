@@ -21,12 +21,14 @@ export function HeroSection() {
           width={1600}
           height={1200}
           fetchPriority="high"
-          className="h-full w-full scale-105 object-cover object-[68%_center] opacity-90"
+          className="slow-drift h-full w-full object-cover object-[68%_center] opacity-90 motion-reduce:animate-none"
         />
       </motion.div>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--background)_0%,color-mix(in_oklab,var(--background)_88%,transparent)_35%,transparent_72%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(0deg,var(--background)_0%,transparent_32%)]" />
       <div className="absolute inset-0 bg-background/30 md:bg-transparent" />
+      <div className="light-sweep absolute inset-y-0 left-0 w-1/2 motion-reduce:hidden" />
+      <div className="pointer-events-none absolute right-[8%] top-[18%] h-[50vh] w-[40vw] rounded-full bg-[radial-gradient(circle,color-mix(in_oklab,var(--chrome-highlight)_9%,transparent),transparent_65%)] blur-2xl" />
       <div className="film-grain absolute inset-0" />
 
       <motion.div style={{ y: reduceMotion ? 0 : copyY }} className="relative z-10 mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-14">

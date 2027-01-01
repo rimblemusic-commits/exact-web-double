@@ -1,7 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Landing } from "@/components/landing/landing";
+import { publicCasesOptions } from "@/lib/archive.queries";
+import { ArchiveError, ArchiveNotFound } from "@/components/archive/route-states";
 
 export const Route = createFileRoute("/")({
+  loader: ({ context }) => context.queryClient.ensureQueryData(publicCasesOptions()),
+  errorComponent: ArchiveError,
+  notFoundComponent: ArchiveNotFound,
   head: () => ({
     meta: [
       { title: "ВЕРШИНА — арбитраж на РКО | ZARGAROV" },
