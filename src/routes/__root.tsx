@@ -82,21 +82,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "ZARGAROV RKO" },
       {
         name: "description",
-        content:
-          "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль",
+        content: "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль",
       },
       { name: "author", content: "Семён Гельфенбуйм" },
       { property: "og:title", content: "ZARGAROV RKO" },
       {
         property: "og:description",
-        content:
-          "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль",
+        content: "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@prodsimon" },
       { name: "twitter:title", content: "ZARGAROV RKO" },
-      { name: "twitter:description", content: "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль" },
+      {
+        name: "twitter:description",
+        content: "АРБИТРАЖ НА РКО - только то что работает, только то что приносит прибыль",
+      },
     ],
     links: [
       {

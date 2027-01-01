@@ -16,3 +16,4 @@
 - [ ] Add email sign-in, recovery and protected case management
 - [ ] Verify public/private access, archive rules and desktop/mobile UI
 - [ ] Grant the first administrator role after the owner supplies an email and creates the account
+- [x] Reconcile the uploaded archive brief with the original request (same requirements)
