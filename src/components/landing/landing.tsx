@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { siteConfig } from "@/config/site";
 import { usePresentationProgress } from "@/hooks/use-presentation-progress";
 import { CalculatorSection } from "./calculator-section";
+import { CommunitySection } from "./community-section";
 import { EpilogueSection } from "./epilogue-section";
 import { ChapterRail, Header } from "./header";
 import { HeroSection } from "./hero-section";
@@ -35,6 +36,8 @@ export function Landing() {
         <ResultsSection />
         <ChapterTransition />
         <SystemSection />
+        <ChapterTransition />
+        <CommunitySection />
         <ChapterTransition />
         <PricingSection />
         <ChapterTransition />

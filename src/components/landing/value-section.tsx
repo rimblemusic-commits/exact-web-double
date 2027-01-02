@@ -9,7 +9,7 @@ export function ValueSection() {
     <section id="value" className="relative overflow-hidden py-28 sm:py-36 lg:py-44">
       <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-14">
         <ChapterHeading
-          number="07"
+          number="08"
           eyebrow="Ценность системы"
           title={<>Ты получаешь не информацию.<br /><span className="text-chrome">Ты получаешь систему.</span></>}
           description="Каждый элемент усиливает другой: от понимания модели до практических действий и обратной связи."

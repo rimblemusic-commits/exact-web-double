@@ -47,7 +47,7 @@ export function ChapterHeading({
     <div className={cn("relative", align === "center" && "mx-auto text-center", className)}>
       <Reveal>
         <div className={cn("mb-6 flex items-center gap-4", align === "center" && "justify-center")}>
-          <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground">{number} / 09</span>
+          <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground">{number} / 10</span>
           <span className="h-px w-10 bg-line-strong" />
           <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">{eyebrow}</span>
         </div>

@@ -10,7 +10,7 @@ export function PricingSection() {
     <section id="pricing" className="relative py-28 sm:py-36 lg:py-44">
       <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-14">
         <ChapterHeading
-          number="05"
+          number="06"
           eyebrow="Тарифы"
           title={<>Выбери свой формат<br className="hidden sm:block" /> движения к вершине.</>}
           description="Три формата участия. Один путь к освоению системы арбитража на РКО."

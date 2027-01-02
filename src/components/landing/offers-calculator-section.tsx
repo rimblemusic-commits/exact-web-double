@@ -36,7 +36,7 @@ export function OffersCalculatorSection() {
         <div className="relative min-w-0">
           <Reveal>
             <div className="mb-6 flex items-center gap-4">
-              <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground">06 / 09</span>
+              <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground">07 / 10</span>
               <span className="h-px w-10 bg-line-strong" />
               <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">Калькулятор офферов</span>
             </div>

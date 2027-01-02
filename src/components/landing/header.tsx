@@ -50,7 +50,7 @@ export function Header({ activeChapter }: { activeChapter: ChapterId }) {
           <div className="flex shrink-0 items-center gap-3">
             <div className="hidden items-center gap-2 border-r border-line-strong pr-4 md:flex">
               <span className="font-display text-[10px] text-foreground">{current?.number}</span>
-              <span className="text-[10px] text-muted-foreground">/ 09</span>
+              <span className="text-[10px] text-muted-foreground">/ 10</span>
             </div>
             <a href={siteConfig.telegramUrl} target="_blank" rel="noreferrer" className="hidden min-h-10 items-center rounded-sm bg-primary px-5 font-display text-[10px] font-bold uppercase tracking-wider text-primary-foreground transition hover:bg-chrome-highlight sm:inline-flex">
               Вступить
@@ -71,7 +71,7 @@ export function Header({ activeChapter }: { activeChapter: ChapterId }) {
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <nav className="mx-auto flex h-[calc(100dvh-76px)] max-w-3xl flex-col justify-center px-6 py-8" aria-label="Все главы">
+            <nav className="mx-auto flex h-[calc(100dvh-76px)] max-w-3xl flex-col overflow-y-auto px-6 py-8" aria-label="Все главы">
               {siteConfig.navigation.map((item, index) => (
                 <motion.a
                   key={item.id}

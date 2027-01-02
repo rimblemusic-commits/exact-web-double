@@ -15,11 +15,12 @@ export const siteConfig = {
     { id: "mechanism", number: "02", label: "Механизм" },
     { id: "results", number: "03", label: "Результаты" },
     { id: "system", number: "04", label: "Система" },
-    { id: "pricing", number: "05", label: "Тарифы" },
-    { id: "calculator", number: "06", label: "Цель" },
-    { id: "value", number: "07", label: "Ценность" },
-    { id: "decision", number: "08", label: "Решение" },
-    { id: "epilogue", number: "09", label: "Эпилог" },
+    { id: "community", number: "05", label: "За пределами обучения" },
+    { id: "pricing", number: "06", label: "Тарифы" },
+    { id: "calculator", number: "07", label: "Цель" },
+    { id: "value", number: "08", label: "Ценность" },
+    { id: "decision", number: "09", label: "Решение" },
+    { id: "epilogue", number: "10", label: "Эпилог" },
   ],
   mechanism: [
     {

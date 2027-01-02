@@ -1,5 +1,10 @@
 # Roadmap
 
+## За пределами обучения
+- [x] Add chapter 05 between the system and tariffs with the supplied Dubai photograph and four editorial directions
+- [x] Renumber subsequent chapters and navigation without changing existing offer-unlock requirements
+- [ ] Verify the new chapter, photograph, navigation and desktop/mobile layout
+
 - [x] Build all nine «ВЕРШИНА» chapters from the uploaded specifications
 - [x] Add editable site configuration, working calculator, navigation, and saved presentation progress
 - [x] Apply the black-chrome art direction, responsive layouts, and reduced-motion support

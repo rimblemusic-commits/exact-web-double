@@ -11,7 +11,7 @@
 
 ## Architecture
 
-- Build the landing page as nine chapter components under `src/components/landing`, with editable product content in `src/config` so each chapter can keep a distinct composition without duplicating commercial facts.
+- Keep landing chapters under `src/components/landing`, with editable product content in `src/config` so new chapters can retain distinct compositions without duplicating commercial facts.
 - Keep calculator formulas in `src/lib/calculator.ts` with focused Vitest coverage, and keep presentation progress client-side because navigation progress does not need backend persistence.
 
 - Store the proof archive in Lovable Cloud with a single case model and universal case route; isolate archive UI under `src/components/archive` so the other chapters remain unchanged.

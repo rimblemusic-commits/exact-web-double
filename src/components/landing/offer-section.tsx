@@ -29,7 +29,7 @@ export function OfferSection({ unlocked, nextChapterId }: { unlocked: boolean; n
       <div className="relative mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-14">
         <Reveal>
           <div className="flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-            <span className="font-display text-foreground">08 / 09</span><span className="h-px w-10 bg-line-strong" /><span>Финальный оффер</span>
+            <span className="font-display text-foreground">09 / 10</span><span className="h-px w-10 bg-line-strong" /><span>Финальный оффер</span>
           </div>
         </Reveal>
 

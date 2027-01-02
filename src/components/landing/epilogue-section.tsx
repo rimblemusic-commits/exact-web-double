@@ -38,7 +38,7 @@ export function EpilogueSection() {
       <div className="relative mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-14">
         <div className="flex min-h-[100svh] flex-col justify-center py-28">
           <Reveal>
-            <div className="flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-chrome-mid"><span className="font-display text-foreground">09 / 09</span><span className="h-px w-10 bg-chrome-dark" /><span>Эпилог</span></div>
+            <div className="flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-chrome-mid"><span className="font-display text-foreground">10 / 10</span><span className="h-px w-10 bg-chrome-dark" /><span>Эпилог</span></div>
             <h2 className="mt-8 max-w-6xl font-display text-[clamp(2.8rem,7.4vw,8rem)] font-extrabold uppercase leading-[0.94] tracking-[-0.065em] text-foreground">Хватит оставаться<br /><span className="text-chrome">у подножия.</span></h2>
             <p className="mt-8 max-w-xl text-base leading-7 text-chrome-mid sm:text-lg sm:leading-8">Ты уже увидел, как устроена система. Теперь представь, где можешь оказаться, если начнёшь двигаться.</p>
           </Reveal>

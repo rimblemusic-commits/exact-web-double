@@ -18,7 +18,7 @@ export function CalculatorSection() {
     <section id="calculator" className="relative overflow-hidden bg-surface/25 py-28 sm:py-36 lg:py-44">
       <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-14">
         <ChapterHeading
-          number="06"
+          number="07"
           eyebrow="Калькулятор потенциала"
           title={<>Сколько лидов отделяет<br className="hidden md:block" /> тебя от твоей цели?</>}
           description="У каждой цели есть конкретная математика. Измени значения и посмотри пример расчёта в реальном времени."

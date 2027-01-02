@@ -3,7 +3,8 @@ import { siteConfig, type ChapterId } from "@/config/site";
 
 const STORAGE_KEY = "vershina-presentation-v1";
 const chapterIds = siteConfig.navigation.map((item) => item.id);
-const requiredChapters = chapterIds.slice(0, 7);
+// Keep the original offer-unlock requirements when adding this presentation chapter.
+const requiredChapters = chapterIds.filter((id) => id !== "community").slice(0, 7);
 
 export function usePresentationProgress() {
   const [activeChapter, setActiveChapter] = useState<ChapterId>("gates");
