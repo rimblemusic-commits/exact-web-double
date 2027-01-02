@@ -10,10 +10,12 @@
 - [ ] Replace the guarantee-terms disclosure with exact terms when the user supplies the deadline, eligibility and income criteria, program requirements, and non-achievement procedure
 
 ## Archive of proof
-- [ ] Replace chapter 03 with the editorial archive and real published count
-- [ ] Add universal case pages and evidence viewer
-- [ ] Add Cloud tables, private media and admin-only permissions
-- [ ] Add email sign-in, recovery and protected case management
-- [ ] Verify public/private access, archive rules and desktop/mobile UI
-- [ ] Grant the first administrator role after the owner supplies an email and creates the account
+- [x] Replace chapter 03 with the editorial archive and real published count
+- [x] Add universal case pages and evidence viewer
+- [x] Add Cloud tables, private media and admin-only permissions
+- [x] Add email sign-in, recovery and protected case management
+- [x] Verify public archive, owner access, draft lifecycle, archive rules and desktop/mobile UI
+- [x] Grant the first administrator role to the confirmed owner account rimblemusic@gmail.com
 - [x] Reconcile the uploaded archive brief with the original request (same requirements)
+
+- [ ] Populate real cases with participant consent and proof supplied by the owner; verify publication and populated gallery with those materials

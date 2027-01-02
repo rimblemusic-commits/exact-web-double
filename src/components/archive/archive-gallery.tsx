@@ -22,7 +22,7 @@ export function ArchiveGallery({ cases }: { cases: Dossier[] }) {
               <p className="mb-7 text-[10px] uppercase tracking-[0.3em] text-chrome-mid">
                 Коллекция пройденных путей
               </p>
-              <h2 className="font-display text-[clamp(2rem,4.6vw,4.8rem)] font-extrabold uppercase leading-[1.1] tracking-[-0.055em]">
+              <h2 className="font-display text-[clamp(1.25rem,3.3vw,3.6rem)] font-extrabold uppercase leading-[1.1] tracking-[-0.055em]">
                 105 историй.
                 <br />
                 <span className="text-chrome">105 подтверждений.</span>
@@ -44,7 +44,7 @@ export function ArchiveGallery({ cases }: { cases: Dossier[] }) {
               <i />
               <i />
             </div>
-            <span className="relative font-display text-[clamp(8rem,19vw,19rem)] font-extrabold leading-none tracking-[-0.09em] text-chrome">
+            <span className="relative font-display text-[clamp(7rem,14vw,14rem)] font-extrabold leading-none tracking-[-0.09em] text-chrome">
               105
             </span>
             <span className="relative mt-5 text-[10px] tracking-[0.35em] text-chrome-mid">

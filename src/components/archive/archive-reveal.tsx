@@ -13,7 +13,7 @@ export function ArchiveReveal({
   return (
     <motion.div
       initial={false}
-      whileInView={{ opacity: 1, y: 0 }}
+      whileInView={reduced ? undefined : { y: [12, 0] }}
       viewport={{ once: true }}
       transition={{ duration: reduced ? 0 : 0.8, delay: reduced ? 0 : delay }}
       className={className}
